@@ -17,7 +17,8 @@ This project was developed as an assigned topical project for the ICS4U1: Comput
 
 ### **Requirements**
 - Any version of **Visual Studio 2022** or Higher.
-- **Visual Studio C# Development Package** Installed
+- **Visual Studio C# Development Package** Installed.
+- Any Current Version or **.NET Framework** or **.NET** Installed.
 
 ## **Author(s)**
 - **Tobenna Nnaobi**
